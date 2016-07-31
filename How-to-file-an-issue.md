@@ -1,5 +1,4 @@
-When the extension doesn't do what you want it to do and you need my help, it makes our life a lot easier when you take the following steps:
-
+When the extension doesn't do what you want it to do and you need help, it makes our life a lot easier when you take the following steps:
  * Note the task version number (you can find it next to the More Information link below the task configuration).
  * Check that your account is running the latest version of the task by comparing the version [on the marketplace](https://marketplace.visualstudio.com/items?itemName=geeklearningio.gl-vsts-tasks-azure) with the one on your task. To get the latest version try:
   * Editing any task parameter and save the build definition.
