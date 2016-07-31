@@ -1,0 +1,1 @@
+With this task, you can swap two deployment slots of an Azure Web App.
