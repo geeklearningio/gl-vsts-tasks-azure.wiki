@@ -4,7 +4,7 @@
 
 Build and Release Management extensions that help you to build and publish your applications on Microsoft Azure.
 
-## Install the Microsoft Azure Build and Release Tasks to you account
+## Install the Microsoft Azure Build and Release Tasks to your account
 
 You can find the latest stable version of the VSTS Extension tasks on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=geeklearningio.gl-vsts-tasks-azure).
 
