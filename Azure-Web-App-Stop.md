@@ -4,13 +4,13 @@ Refer to [this link](https://blogs.msdn.microsoft.com/visualstudioalm/2015/10/04
 
 ### Add the task to your Build or Release Definition
 
-![Add-StopWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Add-StopWebApp.png)
+![Add-StopWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-StopWebApp.png)
 
 You will find the task in the "Deploy" category.
 
 ### Configuration
 
-![Configure-StopWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Configure-StopWebApp.png)
+![Configure-StopWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-StopWebApp.png)
 
 ## General
 

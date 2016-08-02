@@ -4,13 +4,13 @@ Refer to [this link](https://blogs.msdn.microsoft.com/visualstudioalm/2015/10/04
 
 ### Add the task to your Build or Release Definition
 
-![Add-StartWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Add-StartWebApp.png)
+![Add-StartWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-StartWebApp.png)
 
 You will find the task in the "Deploy" category.
 
 ### Configuration
 
-![Configure-StartWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Configure-StartWebApp.png)
+![Configure-StartWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-StartWebApp.png)
 
 ## General
 

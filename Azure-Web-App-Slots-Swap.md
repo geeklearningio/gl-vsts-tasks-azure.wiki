@@ -4,13 +4,13 @@ Refer to [this link](https://blogs.msdn.microsoft.com/visualstudioalm/2015/10/04
 
 ### Add the task to your Build or Release Definition
 
-![Add-SwapSlots](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Add-SwapSlots.png)
+![Add-SwapSlots](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-SwapSlots.png)
 
 You will find the task in the "Deploy" category.
 
 ### Configuration
 
-![Configure-SwapSlots](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/screenshots/Configure-SwapSlots.png)
+![Configure-SwapSlots](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-SwapSlots.png)
 
 ## General
 
