@@ -21,4 +21,4 @@ You will find the task in the "Deploy" category.
 
 ## Output
 
-* **Destination Slot Url** - If provided, set a variable with this name and the destination slot url as value. The variable can be used as `$(variableName)` to refer to the hosted url of Web App in subsequent tasks like in the PowerShell on Target Machines task.
+* **Destination Slot Url** - (Optionnal) If provided, set a variable with this name and the destination slot url as value. The variable can be used as `$(variableName)` to refer to the hosted url of Web App in subsequent tasks like in the PowerShell on Target Machines task.
