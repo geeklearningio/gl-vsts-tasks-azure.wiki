@@ -1,7 +1,10 @@
 With this task, you can execute a SQL query on an Azure SQL Database, using an Azure Resource Manager Service Endpoint.
 The query will be executed with SQLCMD, and allow uses of variables.
 
-Refer to [this link](https://blogs.msdn.microsoft.com/visualstudioalm/2015/10/04/automating-azure-resource-group-deployment-using-a-service-principal-in-visual-studio-online-buildrelease-management/) on how to add an Azure Resource Manager Service Endpoint to your VSTS project.
+## Requirements
+
+You should have [Setup an Azure Resource Manager Endpoint](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
+Your Build Agent should have the SQLPS capability, so you have to [Install SQLPS on your Build Agent](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Install-SQLPS-on-your-Build-Agent).
 
 ## Add the task to your Build or Release Definition
 
@@ -19,7 +22,7 @@ You will find the task in the "Deploy" category.
 * **Type** - Type of the SQL script to execute on target: File Path or Inline Script.
  * **Script Path** - Path of the script to execute. Should be fully qualified path or relative to the default working directory.
  * **Inline Script** - Path of the script to execute. Should be fully qualified path or relative to the default working directory.
-* **Arguments** - Arguments passed to the SQLCMD script with the -v option. Should be formatted like `Var1="Value2" Var2="Value2"`. It can then be used with the SQLCMD `$(Var1)` syntax in the script.
+* **Variables** - Variables passed to the SQLCMD script with the -v option. Should be formatted like `Var1=Value1`, with one variable per line. It can then be used with the SQLCMD `$(Var1)` syntax in the script.
 
 ### Target
 

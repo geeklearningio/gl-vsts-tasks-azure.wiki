@@ -1,6 +1,8 @@
 With this task, you can swap two deployment slots of an Azure Web App using an Azure Resource Manager Service Endpoint.
 
-Refer to [this link](https://blogs.msdn.microsoft.com/visualstudioalm/2015/10/04/automating-azure-resource-group-deployment-using-a-service-principal-in-visual-studio-online-buildrelease-management/) on how to add an Azure Resource Manager Service Endpoint to your VSTS project.
+## Requirements
+
+You should have [Setup an Azure Resource Manager Endpoint](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
 ## Add the task to your Build or Release Definition
 

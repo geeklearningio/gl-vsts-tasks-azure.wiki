@@ -13,6 +13,12 @@ You can find the latest stable version of the VSTS Extension tasks on the [Visua
 Our tasks are build and published in continuous (thanks to VSTS, of course). If you are interested or want to contribute, you can ask us the access of the private prerelease extension to install it to your account.
 By definition, this prerelease extension could introduce breaking changes, or could be very unstable, so it is not recommended to use it for your builds and releases, but only for testing purposes.
 
+## How-to's
+
+* [Report an issue](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Report-an-issue)
+* [Setup an Azure Resource Manager Endpoint](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Setup-an-Azure-Resource-Manager-Endpoint)
+* [Install SQLPS on your Build Agent](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Install-SQLPS-on-your-Build-Agent)
+
 ## Tasks included
 
 * **[Azure Web App Slots Swap](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/Azure-Web-App-Slots-Swap)**: Swap two deployment slots of an Azure Web App
