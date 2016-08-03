@@ -6,7 +6,7 @@ You should have [Setup an Azure Resource Manager Endpoint](https://github.com/ge
 
 ## Add the task to your Build or Release Definition
 
-![Add-StopWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-StopWebApp.png)
+![Add-Tasks](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-Tasks.png)
 
 You will find the task in the "Deploy" category.
 
