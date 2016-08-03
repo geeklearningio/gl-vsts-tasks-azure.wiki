@@ -9,7 +9,7 @@ Your Build Agent should have the SQLPS capability, so you have to [Install SQLPS
 
 ## Add the task to your Build or Release Definition
 
-![Add-ExecuteSql](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-ExecuteSql.png)
+![Add-Tasks](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-Tasks.png)
 
 You will find the task in the "Deploy" category.
 
