@@ -3,13 +3,7 @@
 Follow the post below to configure Visual Studio Team Services to communicate with Azure in order to provision or deploy Azure Resource Manager resources such as virtual machines
 
 * To setup Azure Service end point in VSTS, from your Visual Studio Account, navigate to your Team Project and click on gear icon.
-
-![3821.task4-step1](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/45/92/3821.task4-step1.png)
-
 * Click Services tab and click on ‘New Service Endpoint’ in the left pane.
-
-![7571.task4-step2](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/45/92/7571.task4-step2.png)
-
 * From the drop-down, select ‘Azure Resource Manager’ option.
 
 Now, setting up an Azure Service endpoint is easy, you just need to select the subscription on which to create a service endpoint, and you are ready to deploy to Azure.
@@ -44,13 +38,7 @@ Follow the post below to manually configure Visual Studio Team Services
  * Tenant Id
 
 To setup Azure Service end point in VSTS, from your Visual Studio Account, navigate to your Team Project and click on gear icon.
-
-![3821.task4-step1](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/45/92/3821.task4-step1.png)
-
 * Click Services tab and click on ‘New Service Endpoint’ in the left pane.
-
-![7571.task4-step2](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/45/92/7571.task4-step2.png)
-
 * From the drop-down, select ‘Azure Resource Manager’ option. In the dialog, click the link at end of the text “If your subscription is not listed or to specify an existing service principal, click here”, which will switch to manual entry mode. You can always switch back to “Auto creation of SPN mode” by clicking the link in the manual mode dialog.
 
 ![AzureSPN03-300x250](https://msdnshared.blob.core.windows.net/media/2015/10/AzureSPN03-300x250.png)
