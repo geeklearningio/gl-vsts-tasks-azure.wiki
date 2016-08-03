@@ -2,6 +2,7 @@ Before reporting an issue about these tasks, please follow the following steps:
 
 * Check the task version number
  * You can find it next to the "More Information" link below the configuration form
+![Version](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Version.png)
  * Compare it to the latest version [on the marketplace](https://marketplace.visualstudio.com/items?itemName=geeklearningio.gl-vsts-tasks-azure)
  * If different, you can try to "force" an update of your tasks by:
    * Editing any task parameter and save the build definition
