@@ -1,3 +1,5 @@
+![Icon](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Tasks/StopWebApp/icon.png)
+
 With this task, you can stop an Azure Web App, or one of its slot, using an Azure Resource Manager Service Endpoint.
 
 ## Requirements

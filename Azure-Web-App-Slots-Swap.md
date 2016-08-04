@@ -1,3 +1,5 @@
+![Icon](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Tasks/SwapSlots/icon.png)
+
 With this task, you can swap two deployment slots of an Azure Web App using an Azure Resource Manager Service Endpoint.
 
 ## Requirements

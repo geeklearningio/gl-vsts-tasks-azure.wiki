@@ -1,3 +1,5 @@
+![Icon](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Tasks/ExecuteSql/icon.png)
+
 With this task, you can execute a SQL query on an Azure SQL Database, using an Azure Resource Manager Service Endpoint.
 The query will be executed with SQLCMD, and allow uses of variables.
 
