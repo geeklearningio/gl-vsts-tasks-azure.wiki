@@ -5,7 +5,7 @@ The query will be executed with SQLCMD, and allow uses of variables.
 
 ## Requirements
 
-You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint.md) to use this task.
+You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
 Your Build Agent should have the SQLPS capability, so you have to [Install SQLPS on your Build Agent](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Install-SQLPS-on-your-Build-Agent).
 
