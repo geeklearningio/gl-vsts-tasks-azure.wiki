@@ -14,7 +14,7 @@ You will find the task in the "Deploy" category.
 
 ## Configuration
 
-![Configure-RestoreSqlDatabaseToSqlDatabase](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-RestoreSqlDatabaseToSqlDatabase.png)
+![Configure-RestoreSqlDatabaseToSqlDatabase](Screenshots/Configure-RestoreSqlDatabaseToSqlDatabase.png)
 
 ### General
 

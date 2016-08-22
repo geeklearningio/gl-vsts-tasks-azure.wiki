@@ -14,7 +14,7 @@ You will find the task in the "Deploy" category.
 
 ## Configuration
 
-![Configure-StartWebApp](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-StartWebApp.png)
+![Configure-StartWebApp](Screenshots/Configure-StartWebApp.png)
 
 ### General
 

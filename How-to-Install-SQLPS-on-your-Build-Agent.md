@@ -17,4 +17,4 @@ The [SQL Server PowerShell module (sqlps)](https://msdn.microsoft.com/en-us/libr
 
  * Open the Capabilities tab for your build agent, and add the capability "sqlps" with value "sqlps"
 
-  ![Configure-AgentCapability](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-AgentCapability.png)
+  ![Configure-AgentCapability](Screenshots/Configure-AgentCapability.png)

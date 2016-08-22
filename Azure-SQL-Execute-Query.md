@@ -17,7 +17,7 @@ You will find the task in the "Deploy" category.
 
 ## Configuration
 
-![Configure-ExecuteSql](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-ExecuteSql.png)
+![Configure-ExecuteSql](Screenshots/Configure-ExecuteSql.png)
 
 ### General
 
@@ -27,12 +27,12 @@ You will find the task in the "Deploy" category.
  * **Inline Script** - An in-place editable script.
  * **Predefined Script** - This task come with several predefined scripts of common tasks on SQL Azure.
    * **Create User** - Create an user on the target database. Must match an existing login. You must provide the `Login` variable using the Variables input (i.e. `Login=MyUser` or `Login=$(MyUserBuildVariable)`)
-![Configure-ExecuteSql-CreateUser](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-ExecuteSql-CreateUser.png)
+![Configure-ExecuteSql-CreateUser](Screenshots/Configure-ExecuteSql-CreateUser.png)
 
      * **Add Role Member** - Add a role member on the target database (with `sp_addrolemember`). You must provide the `Login` and `Role` variables using the Variables input (i.e. `Login=$(MyUserBuildVariable)` and `Role=$(MyRoleBuildVariable)`)
-![Configure-ExecuteSql-AddRoleMember](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-ExecuteSql-AddRoleMember.png)
+![Configure-ExecuteSql-AddRoleMember](Screenshots/Configure-ExecuteSql-AddRoleMember.png)
      * **Create Database Owner** - Combine the two previous script: create an user and add it to the `db_owner` role on the target database. You must provide the `Login` variable using the Variables input (i.e. `Login=$(MyUserBuildVariable)`)
-![Configure-ExecuteSql-CreateDatabaseOwner](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-ExecuteSql-CreateDatabaseOwner.png)
+![Configure-ExecuteSql-CreateDatabaseOwner](Screenshots/Configure-ExecuteSql-CreateDatabaseOwner.png)
      * Feel free to contribute to add your generic predefined scripts!
 
 * **Variables** - Variables passed to the SQLCMD script with the -v option. Should be formatted like `Var1=Value1`, with one variable per line. It can then be used with the SQLCMD `$(Var1)` syntax in the script.

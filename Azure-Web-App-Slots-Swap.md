@@ -14,7 +14,7 @@ You will find the task in the "Deploy" category.
 
 ## Configuration
 
-![Configure-SwapSlots](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Configure-SwapSlots.png)
+![Configure-SwapSlots](Screenshots/Configure-SwapSlots.png)
 
 ### General
 
