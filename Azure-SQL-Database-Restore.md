@@ -4,7 +4,7 @@ With this task, you can restore an Azure SQL Database to another Azure SQL Datab
 
 ## Requirements
 
-You should have [Setup an Azure Resource Manager Endpoint](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
+You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
 ## Add the task to your Build or Release Definition
 

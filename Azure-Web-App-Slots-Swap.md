@@ -4,7 +4,7 @@ With this task, you can swap two deployment slots of an Azure Web App using an A
 
 ## Requirements
 
-You should have [Setup an Azure Resource Manager Endpoint](https://github.com/geeklearningio/gl-vsts-tasks-azure/wiki/How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
+You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
 ## Add the task to your Build or Release Definition
 
