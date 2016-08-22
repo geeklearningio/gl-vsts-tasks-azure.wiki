@@ -3,6 +3,7 @@
 With this task, you can deploy an Azure SQL Database using multiple DACPAC and performing incremental deployments based on current Data-Tier Application version, using an Azure Resource Manager Service Endpoint.
 
 It will :
+
 1. Take a list of DACPAC files as an input, and read their version numbers by reading the `DacMetadata.xml` file inside
 2. Get the version of the target Azure SQL Database by executing `select type_version from master.dbo.sysdac_instances` on the SQL Server (or default to `0.0.0.0`)
 3. Deploy all DACPAC files, ordered by their version number, with version greater than the current database version using SQLPackage.exe. It will automatically add the `/p:RegisterDataTierApplication=True` to register the new version on the target server.
