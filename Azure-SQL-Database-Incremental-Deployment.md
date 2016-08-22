@@ -1,13 +1,19 @@
 ![Icon](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Tasks/SqlMultiDacpacDeployment/icon.png)
 
-With this task, you can execute a SQL query on an Azure SQL Database, using an Azure Resource Manager Service Endpoint.
-The query will be executed with SQLCMD, and allow uses of variables.
+With this task, you can deploy an Azure SQL Database using multiple DACPAC and performing incremental deployments based on current Data-Tier Application version, using an Azure Resource Manager Service Endpoint.
+
+It will :
+1. Take a list of DACPAC files as an input, and read their version numbers by reading the `DacMetadata.xml` file inside
+2. Get the version of the target Azure SQL Database by executing `select type_version from master.dbo.sysdac_instances` on the SQL Server (or default to `0.0.0.0`)
+3. Deploy all DACPAC files, ordered by their version number, with version greater than the current database version using SQLPackage.exe. It will automatically add the `/p:RegisterDataTierApplication=True` to register the new version on the target server.
 
 ## Requirements
 
 You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
 Your Build Agent should have the SQLPS capability, so you have to [Install SQLPS on your Build Agent](How-to-Install-SQLPS-on-your-Build-Agent).
+
+The task will automatically find the installation path of SQLPackage.exe (installed with SQL Server, or DAC Framework, or Visual Studio). 
 
 ## Add the task to your Build or Release Definition
 
@@ -17,35 +23,21 @@ You will find the task in the "Deploy" category.
 
 ## Configuration
 
-![Configure-ExecuteSql](Screenshots/Configure-ExecuteSql.png)
+![Configure-ExecuteSql](Screenshots/Configure-SqlMultiDacpacDeployment.png)
 
 ### General
 
 * **Azure RM Subscription** - Specifies the Azure Resource Manager Service Endpoint to use.
-* **Type** - Type of the SQL script to execute on target: File Path, Inline Script or Predefined Script.
- * **Script Path** - Path of the script to execute. Should be fully qualified path or relative to the default working directory.
- * **Inline Script** - An in-place editable script.
- * **Predefined Script** - This task come with several predefined scripts of common tasks on SQL Azure.
-   * **Create User** - Create an user on the target database. Must match an existing login. You must provide the `Login` variable using the Variables input (i.e. `Login=MyUser` or `Login=$(MyUserBuildVariable)`)
-![Configure-ExecuteSql-CreateUser](Screenshots/Configure-ExecuteSql-CreateUser.png)
-
-     * **Add Role Member** - Add a role member on the target database (with `sp_addrolemember`). You must provide the `Login` and `Role` variables using the Variables input (i.e. `Login=$(MyUserBuildVariable)` and `Role=$(MyRoleBuildVariable)`)
-![Configure-ExecuteSql-AddRoleMember](Screenshots/Configure-ExecuteSql-AddRoleMember.png)
-     * **Create Database Owner** - Combine the two previous script: create an user and add it to the `db_owner` role on the target database. You must provide the `Login` variable using the Variables input (i.e. `Login=$(MyUserBuildVariable)`)
-![Configure-ExecuteSql-CreateDatabaseOwner](Screenshots/Configure-ExecuteSql-CreateDatabaseOwner.png)
-     * Feel free to contribute to add your generic predefined scripts!
-
-* **Variables** - Variables passed to the SQLCMD script with the -v option. Should be formatted like `Var1=Value1`, with one variable per line. It can then be used with the SQLCMD `$(Var1)` syntax in the script.
- * Predefined SQLCMD variables:
-    
-     * WorkingDirectory: The current path of the script. Usefull with the SQLCMD `:r` syntax to link other SQL files. See [CreateDbOwner.sql](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Tasks/ExecuteSql/SqlPredefinedScripts/CreateDbOwner.sql) as an example.
+* **DACPAC Files** - Location of the DACPAC files on the automation agent or on a UNC path accessible to the automation agent like, \\\\BudgetIT\Web\Deploy\*.dacpac. Predefined system variables like, $(Agent.ReleaseDirectory) can be also used here.
 
 ### Target
 
 * **Azure SQL Server Name** - Azure SQL Server name like, FabrikamSQL.database.windows.net,1433 or FabrikamSQL.database.windows.net.
 * **Database Name** - Name of the Azure SQL Database.
-* **Login** - The Azure SQL Server login, with the permissions required for your script.
-* **Password** - Password for the Azure SQL Server login provided. It can accept variable defined in Build / Release Definitions as `$(passwordVariable)`. You may mark variable type as "secret" to secure it.
+* **Login** - The Azure SQL Server administrator login (the login must have access to the `master` database of the target server).
+* **Password** - Password for the Azure SQL Server login provided. It can accept variable defined in Build / Release Definitions as `$(PasswordVariable)`. You may mark variable type as "secret" to secure it.
+* **Publish Profile** - Publish profile provides fine-grained control over Azure SQL Database creation or upgrades. Specify the path to the Publish profile XML file on the automation agent or on a UNC share. Predefined system variables like, $(Agent.BuildDirectory) or $(Agent.ReleaseDirectory) can be also used here.
+* **Additional SqlPackage.exe Arguments** - Additional SqlPackage.exe arguments that will be applied when creating or updating the Azure SQL Database like, `/p:DropObjectsNotInSource=True /p:DoNotDropObjectTypes=users /p:ExcludeObjectTypes=RoleMembership;users /p:BlockOnPossibleDataLoss=False`.​
 
 ### Firewall
 

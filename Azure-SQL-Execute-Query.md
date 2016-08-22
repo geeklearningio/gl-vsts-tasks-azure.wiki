@@ -45,7 +45,7 @@ You will find the task in the "Deploy" category.
 * **Azure SQL Server Name** - Azure SQL Server name like, FabrikamSQL.database.windows.net,1433 or FabrikamSQL.database.windows.net.
 * **Database Name** - Name of the Azure SQL Database.
 * **Login** - The Azure SQL Server login, with the permissions required for your script.
-* **Password** - Password for the Azure SQL Server login provided. It can accept variable defined in Build / Release Definitions as `$(passwordVariable)`. You may mark variable type as "secret" to secure it.
+* **Password** - Password for the Azure SQL Server login provided. It can accept variable defined in Build / Release Definitions as `$(PasswordVariable)`. You may mark variable type as "secret" to secure it.
 
 ### Firewall
 
