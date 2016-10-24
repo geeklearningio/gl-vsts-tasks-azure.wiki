@@ -6,6 +6,8 @@ With this task, copy files to, from or between azure blob containers.
 
 You should have [Setup an Azure Resource Manager Endpoint](How-to-Setup-an-Azure-Resource-Manager-Endpoint) to use this task.
 
+License forbids azcopy bundling with third party software, so depending on the version of the agent you might need to install AzCopy yourself. New Xplat Agent on windows appears to have it bundled by default.
+
 ## Add the task to your Build or Release Definition
 
 ![Add-Tasks](https://github.com/geeklearningio/gl-vsts-tasks-azure/blob/master/Extension/Screenshots/Add-Tasks.png)
