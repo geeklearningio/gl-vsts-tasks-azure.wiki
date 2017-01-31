@@ -27,4 +27,4 @@ By definition, this prerelease extension could introduce breaking changes, or co
 * **[Azure SQL Execute Query](Azure-SQL-Execute-Query)**: Execute a SQL query on an Azure SQL Database
 * **[Azure SQL Database Restore](Azure-SQL-Database-Restore)**: Restore an Azure SQL Database to another Azure SQL Database on the same server using the latest point-in-time backup
 * **[Azure SQL Database Incremental Deployment](Azure-SQL-Database-Incremental-Deployment)**: Deploy an Azure SQL Database using multiple DACPAC and performing incremental deployments based on current Data-Tier Application version
-* **[AzCopy](AzCopy)**: A task which makes AzCopy easy as pie
+* **[Azure Copy Files](AzCopy)**: A task which makes AzCopy easy as pie
