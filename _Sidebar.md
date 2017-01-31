@@ -10,4 +10,4 @@
  * [Azure SQL Execute Query](Azure-SQL-Execute-Query)
  * [Azure SQL Database Restore](Azure-SQL-Database-Restore)
  * [Azure SQL Database Incremental Deployment](Azure-SQL-Database-Incremental-Deployment)
- * [AzCopy](AzCopy)
+ * [Azure Copy Files](AzCopy)
